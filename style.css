@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+}
+
+/* HEADER */
+header {
+    background-color: #222;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Ajuste do grupo do carrinho no topo */
+.controle-carrinho {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* MAIN */
+main {
+    padding: 20px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+/* GRID */
+.grid-produtos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 30%;
+    border-radius: 10px;
+}
+
+/* BOTÃO GERAL */
+button {
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* BOTÃO ADICIONAR (AZUL) */
+.btn-adicionar {
+    background-color: #007BFF;
+}
+
+.btn-adicionar:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
+
+/* BOTÃO FINALIZAR (VERDE) */
+#btn-finalizar {
+    background-color: #28a745;
+    margin-top: 0; /* Remove a margem para alinhar no header */
+}
+
+#btn-finalizar:hover {
+    background-color: #218838;
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #222;
+    color: white;
+    margin-top: 30px;
+}
